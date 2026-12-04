@@ -1,0 +1,14 @@
+{
+  "appId": "fr.editionsbastien.studiophoto",
+  "appName": "Studio Photo",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https",
+    "url": "https://bastien1051.github.io/Studio-photo/",
+    "errorPath": "index.html",
+    "allowNavigation": ["bastien1051.github.io"]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "studio-photo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 4180 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4180 --strictPort",
+    "test": "vitest run",
+    "e2e": "node scripts/e2e.mjs",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.0",
+    "@capacitor/core": "^8.6.0",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/share": "^8.0.3",
+    "@fontsource/source-sans-3": "^5.2.9",
+    "@huggingface/transformers": "^3.8.1",
+    "ag-psd": "^28.2.1",
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.0",
+    "playwright-core": "^1.57.0",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^3.2.4"
+  }
+}

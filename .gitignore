@@ -1,0 +1,16 @@
+node_modules
+dist
+.DS_Store
+*.local
+android/.gradle
+android/app/build
+android/build
+android/local.properties
+android/captures
+android/.idea
+*.apk
+.idea
+*.log
+playwright-report
+test-results
+e2e-shots

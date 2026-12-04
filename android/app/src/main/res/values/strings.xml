@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Studio Photo</string>
+    <string name="title_activity_main">Studio Photo</string>
+    <string name="package_name">fr.editionsbastien.studiophoto</string>
+    <string name="custom_url_scheme">fr.editionsbastien.studiophoto</string>
+</resources>
